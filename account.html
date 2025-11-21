@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>account</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div id="top_nav">
+                <div id="contect_nav">
+                    <img src="img/contect_nav.png">
+                    <p>+(94)123456789</p>
+                </div>
+                <div id="center_nav">
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="rent.html">Rent</a></li>
+                        <li><a href="brand.html">Brands</a></li>
+                        <li><a href="contect.html">Contect Us</a></li>
+                        <li><a href="about.html">About</a></li>
+
+                    </ul>
+                </div>
+            </div>
+        </nav>
+        <hr>
+        <div id="bottom_nav">
+            <h1>RavanaCam RentalLK</h1>
+            <div id="bottom_center">
+                <label>
+                    <img src="img/search_b.png">
+                    <input type="text" placeholder="Search prouct">
+
+                </label>
+                <button>Search</button>
+                <div id="bottom_center_log">
+                    <a href="account.html">
+                        <img src="img/account.png">
+                        <p>Account</p>
+                    </a>
+                    <a href="cart.html">
+                        <img src="img/cart.png">
+                        <p>My cart</p>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+    <div id="register_form_main">
+        <h1>Create Account</h1>
+        <form method="post" action="account.php" id="register_form">
+            <div class="register_detail">
+                 <label for="name">Full Name:</label>
+            <input name="full_name" id="name" placeholder="Full Name">
+            </div>
+             <div class="register_detail">
+                <label for="email">Email:</label>
+            <input name="email" id="email" placeholder="Email" >
+            </div>
+            <div class="register_detail">
+                 <label for="name">Gender:</label>
+            <select name="gender" id="gender">
+                <option>Male</option>
+                <option>Female</option>
+            </select>
+            </div>
+            <div class="register_detail">
+                <label for="nic">NIC NO:</label>
+            <input name="nic" id="nic" placeholder="NIC NO" >
+            </div>
+           
+            <div class="register_detail">
+                <label for="name">City:</label>
+            <input name="city" id="city" placeholder="city">
+            </div>
+             <div class="register_detail">
+                <label for="name">Distric:</label>
+            <select name="distric" id="distric">
+                <option>Jaffna</option>
+                <option>Colombo</option>
+                <option>Kandy</option>
+                <option>Nuwara Eliya</option>
+                <option>Galle</option>
+                <option>Vavuniya</option>
+            </select>
+            </div>
+            <div class="register_detail">
+                <label for="name">Address:</label>
+            <input name="address" id="Address" placeholder="Address">
+            </div>
+            <div class="register_detail">
+                <label for="name">Phone No:</label>
+            <input name="phone_no" id="phone no" placeholder="Mobile no">
+            </div>
+            <div class="register_detail">
+                 <label for="password">Password:</label>
+            <input name="password" id="password" placeholder="Password" >
+            </div>
+            <div class="register_detail">
+                 <label for="Conform password">Conform Password:</label>
+            <input name="conform_password" id="conform_password" placeholder="Conform Password">
+            </div>
+           
+            
+            <button>submit</button>
+        </form>
+    </div>
+</body>
+</html>

@@ -1,0 +1,409 @@
+* {
+    margin: 0;
+    padding: 0;
+
+}
+
+body {
+    width: 100vw;
+    height: 100vh;
+}
+
+header {
+    width: 100vw;
+    position: fixed;
+    height: auto;
+    position: absolute;
+    top: 0;
+
+}
+
+#top_nav {
+    display: flex;
+    justify-content: center;
+    width: 100vw;
+    align-items: center;
+}
+
+#contect_nav {
+    display: flex;
+    color: blue;
+    text-align: center;
+    width: 100vw;
+    margin-left: 8%;
+    align-items: center;
+
+
+}
+
+#contect_nav img {
+    width: 29%;
+    height: auto;
+}
+
+#center_nav ul {
+    display: flex;
+    width: 80vw;
+    margin-left: 30%;
+
+}
+
+#center_nav ul li {
+    list-style: none;
+    margin: 1%;
+    box-sizing: border-box;
+}
+
+#center_nav a {
+    text-decoration: none;
+    color: black;
+
+}
+
+#bottom_nav {
+    display: flex;
+    flex-direction: row;
+    width: 100wv;
+    padding-top: 2%;
+    padding-bottom: 2%;
+    background-color: dimgray;
+
+}
+
+#bottom_nav label {
+    background-color: lightgray;
+    border-radius: 10px;
+    display: flex;
+    justify-content: start;
+    width: 30%;
+    border: 1px solid black;
+
+}
+
+#bottom_nav input {
+    border: none;
+    color: black;
+    background-color: lightgray;
+    width: 280px;
+    box-shadow: none;
+    outline: none;
+}
+
+#bottom_nav h1 {
+    color: crimson;
+    margin-left: 8%;
+}
+
+#bottom_nav img {
+    width: 30px;
+
+}
+
+#bottom_center {
+    display: flex;
+    justify-content: center;
+    width: 60vw;
+}
+
+#bottom_center button {
+    margin-left: 25px;
+    background-color: darkcyan;
+    border: none;
+    border-radius: 20px;
+    width: 15%;
+}
+
+#bottom_center img {
+    margin-left: 20px;
+    width: 30px;
+}
+
+#bottom_center p {
+    color: red;
+    text-align: center;
+}
+
+#bottom_center_log {
+    display: flex;
+    justify-content: space-around;
+    width: 15vw;
+}
+
+#home {
+    height: auto;
+    padding-top: 10.8%;
+}
+
+#home_head {
+    background-image: url(img/B1.jpg);
+    background-size: cover;
+    background-position: center;
+    height: 60vh;
+}
+
+#home_head h1 {
+    padding-top: 5%;
+    font-size: 3.5rem;
+    color: white;
+    padding-left: 4%;
+}
+
+#home_head p {
+    font-size: 2.5rem;
+    color: white;
+    opacity: 0.7;
+    padding-left: 5%;
+}
+
+#home_sub_header {
+    background-color: aliceblue;
+    border-radius: 15PX;
+    width: 90vw;
+    position: relative;
+    bottom: 60px;
+    left: 40px;
+    padding: 2%;
+}
+
+#home_sub_header h2 {
+    font-size: 2.5rem;
+    padding: 2%;
+
+}
+
+#home_rent_method {
+    display: flex;
+    justify-content: space-around;
+}
+
+.rent_method {
+    background-color: white;
+    width: 22%;
+    border-radius: 15px;
+    padding-bottom: 1%;
+    box-shadow: 5px 3px 10px grey;
+
+}
+
+.rent_method img {
+    width: 80%;
+    height: 190PX;
+    padding-top: 10%;
+    padding-left: 10%;
+}
+
+.rent_method h1 {
+    font-size: 6rem;
+    opacity: 0.3;
+    position: absolute;
+    top: 70px;
+
+}
+
+.rent_method h3 {
+    font-size: 2rem;
+    opacity: 0.7;
+    padding-left: 8%;
+}
+
+.rent_method P {
+    line-height: 1.8;
+    opacity: 0.6;
+    padding-left: 5%;
+    padding-right: 3%;
+}
+
+
+#rent_details {
+    padding-left: 2%;
+
+}
+
+#rent_details h2 {
+    font-size: 2.5rem;
+    padding: 2%;
+
+}
+
+#rent_details P {
+    font-size: 1.2rem;
+    padding: 1%;
+    color: gray;
+}
+
+#details_list {}
+
+#details_list ul {
+    /* list-style: url(img/li_cam.png); */
+    line-height: 1.8;
+    padding-left: 2%;
+
+}
+
+#details_list li {
+    /* list-style: url(img/licam1.png); */
+    font-size: 1.1rem;
+    color: gray;
+}
+
+#details_list h4 {
+    font-size: 1.4rem;
+}
+
+#details_para {
+    color: darkgray;
+    padding-top: 1.5%;
+    padding-bottom: 1.5%;
+}
+
+#register_form_main {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    position: absolute;
+    top: 30%;
+    left: 30%;
+    width: 35%;
+}
+
+#register_form {
+    display: flex;
+    flex-direction: column;
+    line-height: 3;
+
+
+}
+
+#register_form label {
+    font-size: 1.1rem;
+    padding-left: 2%;
+    padding-right: 2%;
+    opacity: 0.7;
+    text-align: center;
+}
+
+#register_form input {
+    border-radius: 3px;
+    height: 35px;
+    border: 1px solid;
+
+}
+
+.register_detail {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+.register_detail select {
+    height: 35px;
+    border-radius: 3px;
+}
+
+#register_form button {
+    width: 80px;
+    border-radius: 40px;
+    background-color: darkred;
+    color: white;
+    font-size: 1.1rem;
+}
+
+#sign_in {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: 100vh;
+}
+
+#sign_in_page {
+    line-height: 3;
+    width: 30vw;
+    text-align: center;
+    background-color: white;
+    box-shadow: 0 0 20px 5px white,
+        10px 10px 20px gray;
+}
+
+#sign_in_head {
+    line-height: 1.2;
+}
+
+.sign_in_input input {
+    height: 30px;
+    width: 60%;
+}
+
+#sign_in_forgot {}
+
+#sign_in_button button {
+    background-color: azure;
+    border: none;
+    padding: 2%;
+}
+
+#sign_up {}
+
+#rent_cameralist {
+    position: relative;
+    top: 30%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: flex-start;
+    padding-bottom: 10%;
+
+}
+
+.rent_cameralist_row {
+    box-shadow: 0 0 20px 5px white,
+        10px 10px 20px gray;
+    border-radius: 20px;
+
+}
+
+.rent_cameralist_row img {
+    width: 165px;
+    border-radius: 20px;
+
+}
+
+#about_main {
+    position: relative;
+    top: 30%;
+}
+
+#about_main h1 {
+    text-align: center;
+
+}
+
+#about_main p {
+    padding-left: 4%;
+    padding-top: 2%;
+    line-height: 2;
+}
+
+footer {
+    position: fixed;
+    background-color: black;
+    width: 100vw;
+    padding: 20px;
+    color: white;
+    text-align: center;
+    bottom: 0;
+}
+
+#footer_rights {
+    
+}
+
+@media screen and (max-width: 768px) {
+    span.psw {
+        display: block;
+        float: none;
+    }
+
+    .cancelbtn {
+        width: 100%;
+    }
+}
